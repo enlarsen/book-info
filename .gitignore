@@ -1,0 +1,6 @@
+# Binaries
+book-info
+book-info.exe
+
+# EPUB files
+*.epub
